@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jewellery", "Jewellery\Jewellery.csproj", "{DDCBA071-6C17-4AFB-94F0-B0A54F56D7D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess", "DataAccess\DataAccess.csproj", "{9316FEC1-4A15-4AEA-AFA7-14D41796F6E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDCBA071-6C17-4AFB-94F0-B0A54F56D7D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDCBA071-6C17-4AFB-94F0-B0A54F56D7D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDCBA071-6C17-4AFB-94F0-B0A54F56D7D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDCBA071-6C17-4AFB-94F0-B0A54F56D7D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9316FEC1-4A15-4AEA-AFA7-14D41796F6E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9316FEC1-4A15-4AEA-AFA7-14D41796F6E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9316FEC1-4A15-4AEA-AFA7-14D41796F6E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9316FEC1-4A15-4AEA-AFA7-14D41796F6E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E376CA6E-CE38-433C-9586-9F9093EDAF36}
+	EndGlobalSection
+EndGlobal
